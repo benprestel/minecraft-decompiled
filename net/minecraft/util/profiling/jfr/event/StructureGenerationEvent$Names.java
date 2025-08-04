@@ -1,0 +1,19 @@
+package net.minecraft.util.profiling.jfr.event;
+
+public interface Names {
+  public static final String CHUNK_POS_X = "chunkPosX";
+  
+  public static final String CHUNK_POS_Z = "chunkPosZ";
+  
+  public static final String STRUCTURE = "structure";
+  
+  public static final String LEVEL = "level";
+  
+  public static final String SUCCESS = "success";
+}
+
+
+/* Location:              C:\Users\benja\source\repos\fabric-example-mod-1.21\.gradle\loom-cache\minecraftMaven\net\minecraft\minecraft-common-077c1ca8a6\1.21.8-net.fabricmc.yarn.1_21_8.1.21.8+build.1-v2\minecraft-common-077c1ca8a6-1.21.8-net.fabricmc.yarn.1_21_8.1.21.8+build.1-v2.jar!\net\minecraf\\util\profiling\jfr\event\StructureGenerationEvent$Names.class
+ * Java compiler version: 21 (65.0)
+ * JD-Core Version:       1.1.3
+ */
